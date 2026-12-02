@@ -14,7 +14,7 @@ export default function Services() {
                     We offer a wide range of logistics services to meet your needs.
                 </p>
             </div>
-            <div className="gap-8 grid grid-cols-1 lg:grid-cols-3 px-12 lg:px-24 py-6 lg:py-12">
+            <div className="gap-8 grid grid-cols-1 lg:grid-cols-3 px-12 lg:px-24 py-3 lg:py-6">
                 <ServiceCard
                     title="Freight Transportation"
                     description="Reliable and efficient freight transportation solutions for your business."

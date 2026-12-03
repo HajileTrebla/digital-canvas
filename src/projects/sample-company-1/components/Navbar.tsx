@@ -4,7 +4,7 @@ export default function Navbar() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
     return (
-        <header className="bg-green-950 shadow-md py-2 text-gray-100">
+        <header className="bg-emerald-950 shadow-md py-2 text-gray-100">
             <div className="grid grid-cols-2 md:grid-cols-5 mx-auto px-6 container">
                 <a className="items-center col-span-1 font-bold text-m hover:text-gray-300 transition" href="/">
                     <span>RIVERSIDE LOGISTICS</span>
@@ -37,7 +37,7 @@ export default function Navbar() {
 
                 {/* Mobile Dropdown Menu */}
                 {isMenuOpen && (
-                    <nav className="md:hidden flex flex-col gap-3 mt-2 px-4 pt-3 pb-4 border-green-900 border-t">
+                    <nav className="md:hidden flex flex-col gap-3 mt-2 px-4 pt-3 pb-4 border-emerald-900 border-t">
                     <a
                         className="hover:text-gray-300 transition"
                         href="#services"
@@ -60,7 +60,7 @@ export default function Navbar() {
                         Contact
                     </a>
                     <a
-                        className="pt-2 border-green-900 border-t font-medium hover:text-gray-300 transition"
+                        className="pt-2 border-emerald-900 border-t font-medium hover:text-gray-300 transition"
                         href="/login"
                         onClick={() => setIsMenuOpen(false)}
                     >

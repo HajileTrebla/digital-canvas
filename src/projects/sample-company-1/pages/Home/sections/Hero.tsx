@@ -2,7 +2,7 @@ import hero from "../../../assets/trucking.jpg";
 
 export default function Home() {
     return (
-        <main id="hero" className="flex flex-col bg-green-950">
+        <main id="hero" className="flex flex-col bg-emerald-950">
             <div className="gap-4 grid grid-cols-1 lg:grid-cols-2 mt-6">
                 <div className="relative flex flex-col gap-9 lg:gap-18 px-6 lg:px-24 py-12 overflow-hidden">
                     <div
@@ -10,7 +10,7 @@ export default function Home() {
                         className="lg:hidden absolute inset-0 bg-cover bg-center opacity-40 pointer-events-none"
                     />
                     <div
-                        className="absolute inset-0 bg-gradient-to-br from-transparent via-green-950/40 to-green-950/80 pointer-events-none"
+                        className="absolute inset-0 bg-gradient-to-br from-transparent via-emerald-950/40 to-emerald-950/80 pointer-events-none"
                     />
                     <div id="top" className="z-10 flex flex-col gap-4">
                         <h3>
